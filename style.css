@@ -1,0 +1,78 @@
+body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            color: #d2691e;
+            border-bottom: 3px solid #d2691e;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #cd853f;
+            margin-top: 30px;
+            border-left: 4px solid #cd853f;
+            padding-left: 15px;
+        }
+        h3 {
+            color: #8b4513;
+            margin-top: 25px;
+        }
+        h4 {
+            color: #a0522d;
+        }
+        .phase {
+            background: #faf7f0;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .practice-projects {
+            background: #e8f5e8;
+            border-left: 4px solid #4CAF50;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .tips {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .warning {
+            background: #f8d7da;
+            border-left: 4px solid #dc3545;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+        ul, ol {
+            padding-left: 25px;
+        }
+        li {
+            margin: 8px 0;
+        }
+        .milestone {
+            margin: 5px 0;
+        }
+        .milestone::before {
+            content: "✅ ";
+            color: #4CAF50;
+        }
+        strong {
+            color: #8b4513;
+        }
+        .duration {
+            color: #666;
+            font-style: italic;
+            float: right;
+        }
